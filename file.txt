@@ -1,1 +1,1 @@
-Welcome to the project from User 2.
+Welcome to the project from both User 1 and User 2.
