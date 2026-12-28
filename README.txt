@@ -4,3 +4,4 @@ Learning how to unstage files.
 Changes made on master branch
 This is unfinished work for stash demonstration.
 Learning Git push and pull operations.
+This change is made by User 1.
